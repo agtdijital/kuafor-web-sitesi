@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Beauty & Hair Studio | Bayan Kuaförü & Güzellik Salonu</title>
+    <meta name="description" content="Saç tasarımı, ombre, sombre, gelin saçı, makyaj ve profesyonel cilt bakımı. Hemen online randevunuzu alın.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+<!-- ORAR_TR_RESPONSIVE_START -->
+<style id="orar-tr-responsive-guard">
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { max-width: 100%; overflow-x: hidden; overflow-x: clip; }
+  img, video, canvas, svg, iframe, embed, object { max-width: 100%; }
+  img:not([data-site-logo="true"]):not(#orar-tr-developer-footer img), video { height: auto; }
+  figure { max-width: 100%; margin-left: auto; margin-right: auto; }
+  pre, code { max-width: 100%; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  h1, h2, h3, h4, h5, h6, p, li, figcaption, a, button, span {
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+  }
+  header, nav, .navbar, .topbar, .actions, .hero-actions, .btn-group {
+    max-width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  header > *, nav > *, .navbar > *, .brand, .logo, .navbar-brand {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .brand, .logo, .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .btn, .btn-primary, .btn-secondary, button {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+  .grid, .cards, .features { max-width: 100%; }
+  @media (max-width: 640px) {
+    header, nav, .navbar { padding: 14px 16px; }
+    .hero, main, section { padding-left: 16px; padding-right: 16px; max-width: 100%; }
+    .hero { margin-top: 36px; margin-bottom: 32px; }
+    h1 { font-size: clamp(1.6rem, 7vw, 2.3rem); line-height: 1.15; }
+    h2 { font-size: clamp(1.3rem, 5.5vw, 1.85rem); line-height: 1.2; }
+    .grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .actions { flex-direction: column; align-items: stretch; }
+    .actions .btn-primary, .actions .btn-secondary, .actions a, .actions button { width: 100%; }
+    #orar-tr-developer-footer > div { flex-direction: column; align-items: flex-start; }
+    #orar-tr-developer-footer .orar-tr-site-link { width: 100%; justify-content: center; }
+  }
+  @media (min-width: 641px) and (max-width: 1024px) {
+    .hero, main, section, .grid { padding-left: 20px; padding-right: 20px; }
+  }
+</style>
+<!-- ORAR_TR_RESPONSIVE_END -->
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">
+                <i class="fa-solid fa-sparkles"></i>
+                <span>LUMIÈRE<strong>STUDIO</strong></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active">Ana Sayfa</a>
+                <a href="#about" class="nav-link">Hakkımızda</a>
+                <a href="#services" class="nav-link">Hizmetler</a>
+                <a href="#team" class="nav-link">Ekibimiz</a>
+                <a href="#gallery" class="nav-link">Galeri</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-primary open-modal">Randevu Al</button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menüyü Aç">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> ZARAFET & GÜZELLİK MERKEZİ</span>
+            <h1 class="hero-title">IŞILTINIZI <span class="text-rose">ORTAYA</span><br>ÇIKARAN DOKUNUŞ</h1>
+            <p class="hero-subtitle">Kişiye özel saç tasarımı, doğal ombre-sombre uygulamaları, profesyonel makyaj ve gelin hazırlığı ile kendinizi şımartın.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-lg open-modal">
+                    <i class="fa-regular fa-calendar-check"></i> Hemen Randevu Al
+                </button>
+                <a href="#services" class="btn btn-outline btn-lg">Fiyat Listesi</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num">10+</span>
+                    <span class="stat-label">Yıllık Deneyim</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">12K+</span>
+                    <span class="stat-label">Mutlu Misafir</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">4.9</span>
+                    <span class="stat-label">Müşteri Puanı</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container about-grid">
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Bayan Kuaför Salonu" class="about-img-main">
+                <div class="experience-badge">
+                    <span class="exp-years">10</span>
+                    <span class="exp-text">Yıllık<br>Zarafet</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag">HAKKIMIZDA</span>
+                <h2 class="section-title">Doğal Güzelliğinizi <span class="text-rose">Vurguluyoruz</span></h2>
+                <p class="section-desc">Lumière Studio olarak, saçınızın sağlığını ön planda tutarak en güncel renklendirme ve kesim tekniklerini uyguluyoruz. Dünya standartlarında bakım ürünleri ve ferah salon atmosferimizle her ziyaretinizi özel bir ritüele dönüştürüyoruz.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check"></i> Saç yapısına ve ten rengine özel renk danışmanlığı</li>
+                    <li><i class="fa-solid fa-check"></i> Yıpratmayan amonyaksız ve organik boya seçenekleri</li>
+                    <li><i class="fa-solid fa-check"></i> Özel gelin odası ve kişiye özel prova hizmeti</li>
+                    <li><i class="fa-solid fa-check"></i> Beklemeden hızlı online randevu imkanı</li>
+                </ul>
+                <button class="btn btn-primary open-modal">Randevu Oluştur</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Price List -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">HİZMETLER & FİYATLAR</span>
+                <h2 class="section-title">Bakım <span class="text-rose">Menümüz</span></h2>
+                <p class="section-desc mx-auto">Size en uygun bakım veya tasarım hizmetini seçin, WhatsApp üzerinden anında randevu alın.</p>
+            </div>
+
+            <div class="filter-tabs" id="serviceFilters">
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="sac">Saç Kesim & Şekil</button>
+                <button class="filter-btn" data-filter="renk">Boya & Ombre</button>
+                <button class="filter-btn" data-filter="makyaj">Gelin & Makyaj</button>
+                <button class="filter-btn" data-filter="bakim">Bakım & Tırnak</button>
+            </div>
+
+            <div class="services-grid" id="servicesGrid">
+                <div class="service-card" data-category="sac">
+                    <div class="service-info">
+                        <h3>Tasarım Saç Kesimi & Fön</h3>
+                        <p>Yüz şekline özel kesim, besleyici yıkama ve hacimli fön.</p>
+                    </div>
+                    <div class="service-price">600 ₺</div>
+                </div>
+
+                <div class="service-card" data-category="sac">
+                    <div class="service-info">
+                        <h3>Maşa / Dalga & Özel Şekillendirme</h3>
+                        <p>Günlük veya davetlere özel kalıcı dalga ve şekillendirme.</p>
+                    </div>
+                    <div class="service-price">450 ₺</div>
+                </div>
+
+                <div class="service-card" data-category="renk">
+                    <div class="service-info">
+                        <h3>Dip & Komple Saç Boyama</h3>
+                        <p>Saç dokusunu koruyan profesyonel pigmentlerle canlı renkler.</p>
+                    </div>
+                    <div class="service-price">1.100 ₺</div>
+                </div>
+
+                <div class="service-card" data-category="renk">
+                    <div class="service-info">
+                        <h3>Ombre / Sombre / Balyaj</h3>
+                        <p>Doğal geçişli, güneşte açılmış efektli modern açma işlemleri.</p>
+                    </div>
+                    <div class="service-price">2.800 ₺</div>
+                </div>
+
+                <div class="service-card" data-category="bakim">
+                    <div class="service-info">
+                        <h3>Keratin Botox & Saç Bakımı</h3>
+                        <p>Yıpranmış saçlara derinlemesine onarım, parlaklık ve yumuşaklık.</p>
+                    </div>
+                    <div class="service-price">1.400 ₺</div>
+                </div>
+
+                <div class="service-card" data-category="bakim">
+                    <div class="service-info">
+                        <h3>Manikür, Pedikür & Kalıcı Oje</h3>
+                        <p>Steril ekipmanlarla el-ayak bakımı ve uzun süre kalıcı oje uygulaması.</p>
+                    </div>
+                    <div class="service-price">750 ₺</div>
+                </div>
+
+                <div class="service-card" data-category="makyaj">
+                    <div class="service-info">
+                        <h3>Profesyonel Gece & Davet Makyajı</h3>
+                        <p>Cilt tipine uygun, gün boyu kalıcı porselen ve doğal makyaj.</p>
+                    </div>
+                    <div class="service-price">1.200 ₺</div>
+                </div>
+
+                <div class="service-card" data-category="makyaj">
+                    <div class="service-info">
+                        <h3>VIP Gelin Saçı & Makyaj Paketi</h3>
+                        <p>Ön prova, özel gelin saçı tasarımı, profesyonel makyaj ve takma kirpik.</p>
+                    </div>
+                    <div class="service-price">5.500 ₺</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team" id="team">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">UZMANLARIMIZ</span>
+                <h2 class="section-title">Yaratıcı <span class="text-rose">Ekibimiz</span></h2>
+                <p class="section-desc mx-auto">Her biri alanında uzman stilistlerimizle hayalinizdeki görünüme kavuşun.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80" alt="Selin Arslan">
+                    </div>
+                    <div class="team-info">
+                        <h3>Selin Arslan</h3>
+                        <span>Kurucu & Baş Stilist</span>
+                        <div class="team-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&q=80" alt="Deniz Korkmaz">
+                    </div>
+                    <div class="team-info">
+                        <h3>Deniz Korkmaz</h3>
+                        <span>Renk & Ombre Uzmanı</span>
+                        <div class="team-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Ece Aydın">
+                    </div>
+                    <div class="team-info">
+                        <h3>Ece Aydın</h3>
+                        <span>Gelin Saçı & Make-up Artist</span>
+                        <div class="team-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">GALERİ</span>
+                <h2 class="section-title">Salondan <span class="text-rose">İlhamlar</span></h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80" alt="Saç Tasarımı">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=80" alt="Salon Atmosferi">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=80" alt="Balyaj ve Renklendirme">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=700&q=80" alt="Profesyonel Makyaj">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Working Hours -->
+    <section class="section contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <span class="section-tag">İLETİŞİM</span>
+                <h2 class="section-title">Bizi <span class="text-rose">Ziyaret Edin</span></h2>
+                <p class="section-desc">Saç danışmanlığı, gelin paketi detayları veya randevu için bizimle dilediğiniz zaman iletişime geçebilirsiniz.</p>
+
+                <div class="info-items">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Adres</h4>
+                            <p>Bağdat Caddesi, Çınar Mahallesi No:112/B, Türkiye</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p><a href="tel:+905559876543">+90 555 987 65 43</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <h4>Çalışma Saatleri</h4>
+                            <p>Salı - Pazar: 09:30 - 20:00</p>
+                            <p>Pazartesi: Kapalı</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3>Bize Yazın</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="cName">Adınız Soyadınız</label>
+                        <input type="text" id="cName" placeholder="Örn: Ayşe Yılmaz" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cPhone">Telefon Numaranız</label>
+                        <input type="tel" id="cPhone" placeholder="05XX XXX XX XX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cMessage">Mesajınız</label>
+                        <textarea id="cMessage" rows="4" placeholder="Size nasıl yardımcı olabiliriz?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Mesaj Gönder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>LUMIÈRE<strong>STUDIO</strong></span>
+                </a>
+                <p>Zarafetin ve modern saç tasarımının adresi.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Lumière Beauty & Hair Studio. Tüm hakları saklıdır.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal-backdrop" id="bookingModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModal" aria-label="Kapat">&times;</button>
+            <div class="modal-header">
+                <h3>Online <span class="text-rose">Randevu</span></h3>
+                <p>Bilgilerinizi girin, randevu talebinizi WhatsApp üzerinden anında iletelim.</p>
+            </div>
+            <form id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bName">Ad Soyad *</label>
+                        <input type="text" id="bName" placeholder="Adınız Soyadınız" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bPhone">Telefon *</label>
+                        <input type="tel" id="bPhone" placeholder="05XX XXX XX XX" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="bService">Hizmet Seçimi *</label>
+                    <select id="bService" required>
+                        <option value="Tasarım Saç Kesimi & Fön (600 ₺)">Tasarım Saç Kesimi & Fön (600 ₺)</option>
+                        <option value="Maşa / Dalga & Şekillendirme (450 ₺)">Maşa / Dalga & Şekillendirme (450 ₺)</option>
+                        <option value="Dip & Komple Saç Boyama (1.100 ₺)">Dip & Komple Saç Boyama (1.100 ₺)</option>
+                        <option value="Ombre / Sombre / Balyaj (2.800 ₺)">Ombre / Sombre / Balyaj (2.800 ₺)</option>
+                        <option value="Keratin Botox & Bakım (1.400 ₺)">Keratin Botox & Bakım (1.400 ₺)</option>
+                        <option value="Manikür, Pedikür & Kalıcı Oje (750 ₺)">Manikür, Pedikür & Kalıcı Oje (750 ₺)</option>
+                        <option value="Profesyonel Makyaj (1.200 ₺)">Profesyonel Makyaj (1.200 ₺)</option>
+                        <option value="VIP Gelin Saçı & Makyaj (5.500 ₺)">VIP Gelin Saçı & Makyaj (5.500 ₺)</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bStylist">Uzman Seçimi</label>
+                        <select id="bStylist">
+                            <option value="Fark Etmez">Fark Etmez</option>
+                            <option value="Selin Arslan">Selin Arslan</option>
+                            <option value="Deniz Korkmaz">Deniz Korkmaz</option>
+                            <option value="Ece Aydın">Ece Aydın</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="bDate">Tarih *</label>
+                        <input type="date" id="bDate" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="bTime">Saat *</label>
+                    <select id="bTime" required>
+                        <option value="10:00">10:00</option>
+                        <option value="11:00">11:00</option>
+                        <option value="12:30">12:30</option>
+                        <option value="14:00">14:00</option>
+                        <option value="15:30">15:30</option>
+                        <option value="17:00">17:00</option>
+                        <option value="18:30">18:30</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp ile Randevuyu Onayla
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/905559876543" target="_blank" class="whatsapp-float" aria-label="WhatsApp ile İletişim">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="js/script.js"></script>
+<!-- ORAR_TR_FOOTER_START -->
+<footer id="orar-tr-developer-footer" data-orar-tr-footer="true" style="width:100%;max-width:100%;margin:40px 0 0 0;padding:20px 16px;background:linear-gradient(135deg,#0b0d12 0%,#151822 100%);border-top:1px solid rgba(229,26,36,0.38);box-sizing:border-box;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#f3f4f6;">
+  <div style="width:100%;max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;box-sizing:border-box;">
+    <a href="https://www.orar.tr" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#ffffff;min-width:0;max-width:100%;box-sizing:border-box;">
+      <img src="assets/orar-tr-logo.png" alt="Orar TR Logo" width="40" height="40" style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(229,26,36,0.65);background:#000000;display:block;flex-shrink:0;box-sizing:border-box;" />
+      <span style="display:flex;flex-direction:column;line-height:1.25;text-align:left;min-width:0;box-sizing:border-box;">
+        <span style="font-size:10px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#ff5c66;">Geliştirici</span>
+        <span style="font-size:15px;font-weight:800;letter-spacing:-0.01em;color:#ffffff;overflow-wrap:anywhere;">Orar TR</span>
+      </span>
+    </a>
+    <a class="orar-tr-site-link" href="https://www.orar.tr" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;background:rgba(229,26,36,0.14);border:1px solid rgba(229,26,36,0.45);color:#ff8a90;font-size:13px;font-weight:600;text-decoration:none;line-height:1.2;max-width:100%;overflow-wrap:anywhere;box-sizing:border-box;">
+      <span>https://www.orar.tr</span>
+      <span aria-hidden="true" style="font-size:12px;flex-shrink:0;">&#8599;</span>
+    </a>
+  </div>
+</footer>
+<!-- ORAR_TR_FOOTER_END -->
+</body>
+</html>
